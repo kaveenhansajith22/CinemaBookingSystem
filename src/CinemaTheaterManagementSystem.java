@@ -9,9 +9,9 @@ public class CinemaTheaterManagementSystem {
 
     public static void main(String[] args) {
 
-        Movie m1 = new Movie(1, "menna awith gorillek", 120, 1000, 60);
-        Movie m2 = new Movie(2, "Ranja", 100, 900, 89);
-        Movie m3 = new Movie(3, "ispooder man", 120, 130, 20);
+        Movie m1 = new Movie(1, "Inception", 120, 1000, 60);
+        Movie m2 = new Movie(2, "Interstellar", 100, 900, 89);
+        Movie m3 = new Movie(3, "The Dark Knight", 120, 130, 20);
 
         movies.add(m1);
         movies.add(m2);
