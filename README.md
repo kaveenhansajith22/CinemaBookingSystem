@@ -545,19 +545,19 @@ Enter choice:
 ==== Available Movies ====
 
 Movie ID: 1
-Movie Name: menna awith gorillek
+Movie Name: Inception
 Duration: 120.0 min
 Ticket Price: Rs.1000.0
 Available Seats: 60
 
 Movie ID: 2
-Movie Name: Ranja
+Movie Name: Interstellar
 Duration: 100.0 min
 Ticket Price: Rs.900.0
 Available Seats: 89
 
 Movie ID: 3
-Movie Name: ispooder man
+Movie Name: The Dark Knight
 Duration: 120.0 min
 Ticket Price: Rs.130.0
 Available Seats: 20
@@ -583,7 +583,7 @@ Enter number of seats: 2
 ```text
 ========== BOOKING CONFIRMED ==========
 Customer: Kaveen
-Movie: menna awith gorillek
+Movie: Inception
 Price: Rs.800.0
 Ticket Type: StudentTicket
 Number of Seats: 2
